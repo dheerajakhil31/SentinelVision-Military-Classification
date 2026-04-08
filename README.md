@@ -1,6 +1,6 @@
 # SentinelVision: Military Classification System
 
-## 📌 Overview
+##  Overview
 
 This project focuses on **Deep Learning-based Military Object Classification** using CNN and MobileNetV2 architectures.
 
@@ -14,14 +14,14 @@ It classifies military-related entities such as:
 
 ---
 
-## 🧠 Models Used
+##  Models Used
 
 * Custom CNN Model
 * MobileNetV2 (Transfer Learning)
 
 ---
 
-## 📊 Results
+## Results
 
 * Achieved strong classification performance across multiple classes
 * Evaluation metrics include:
@@ -32,7 +32,7 @@ It classifies military-related entities such as:
 
 ---
 
-## 📷 Sample Outputs
+## Sample Outputs
 
 ### Confusion Matrix
 
@@ -44,7 +44,7 @@ It classifies military-related entities such as:
 
 ---
 
-## ⚙️ How to Run
+## How to Run
 
 ### Install dependencies
 
@@ -66,7 +66,7 @@ python predict_image.py
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 * `train_classifier.py` → CNN training
 * `train_mobilenetv2.py` → Transfer learning model
