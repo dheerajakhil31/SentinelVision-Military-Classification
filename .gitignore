@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# Dataset
+dataset/
+
+# Models
+*.h5
+*.keras
+*.pt
+
+# Training outputs
+runs/
+
+# Unnecessary files
+*.pdf
+
+# Optional (if too many images)
+# *.png
+# *.jpg
